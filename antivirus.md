@@ -44,7 +44,7 @@ Antivirus เป็น Technical Control ที่มีหน้าที่ห
 
 ---
 
-[หัวข้อถัดไป: Keycard Access →](keycard-access.md)
+[หัวข้อถัดไป: Keycard Access →](https://phonchaip-rgb.github.io/keycard-access)
 
 ---
 
